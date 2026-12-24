@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&weight=600&size=42&center=true&vCenter=true&width=800&height=90&duration=3500&pause=1200&color=36BCF7&repeat=true&lines=Hi+There!+👋;I'm+Abdulrahman+Hegazy!;Computer+Engineering+Student;Backend+Engineer" alt="Typing Introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&weight=600&size=42&center=true&vCenter=true&width=800&height=90&duration=3500&pause=1200&color=36BCF7&repeat=true&lines=Hi+There!+👋;I'm+Abdulrahman+Hegazy!;Computer+Engineering+Student;Junior+Software+Engineer" alt="Typing Introduction" />
 </p>
 
 <p align="center">
