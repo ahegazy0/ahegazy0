@@ -58,9 +58,8 @@ I Love deep understanding over surface-level knowledge, strong fundamentals over
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy-ahmed.vercel.app/?username=ahegazy0&theme=flat&no-bg=true&no-frame=true&row=1&column=7">
-</p>
+[![Trophies](https://gitshine.com/trophy?username=ahegazy0&theme=nord&no-frame=true&no-bg=true&column=8)](https://github.com/ahegazy0)
+
 
 ---
 
