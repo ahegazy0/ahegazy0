@@ -18,9 +18,11 @@ src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-
 alt="Coding GIF"
 />
 
-I'm **Abdulrahman Hegazy**, a Computer Engineering student who enjoys understanding how things work and building them from the ground up.
+I'm **Abdulrahman Hegazy**, a Computer Engineering student at Al-Azhar University who enjoys understanding how things work and building them from the ground up.
 
-Currently focused on **backend development**, while building a strong foundation in programming, problem solving, databases, Linux, networking, and **web security**.
+Currently focused on **software engineering**, building practical projects, and strengthening my skills in programming, problem solving, databases, Linux, networking, and **AI**.
+
+I Love deep understanding over surface-level knowledge, strong fundamentals over shortcuts, and always strive to understand the *why* behind the things I build and Learn.
 
 ### 🔗 Find Me
 
